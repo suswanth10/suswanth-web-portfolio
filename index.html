@@ -176,9 +176,11 @@
           </div>
         </div>
 
-        <form class="form" name="contact" method="POST" action="/?submitted=1" data-netlify="true" netlify-honeypot="bot-field" id="contactForm">
-          <input type="hidden" name="form-name" value="contact">
-          <p class="hp"><label>Don't fill this out <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <form class="form" name="contact" method="POST" action="https://api.web3forms.com/submit" id="contactForm">
+          <input type="hidden" name="access_key" value="{{WEB3FORMS_KEY}}">
+          <input type="hidden" name="subject" value="New website enquiry from your portfolio">
+          <input type="hidden" name="from_name" value="Portfolio contact form">
+          <p class="hp"><label>Don't tick this <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></p>
           <label>Your name<input name="name" type="text" autocomplete="name" required></label>
           <label>Email or WhatsApp number<input name="reach" type="text" autocomplete="email" required></label>
           <label>What do you need?

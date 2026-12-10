@@ -31,7 +31,7 @@
   window.addEventListener('resize', updateDemo);
   updateDemo();
 
-  // Contact form (Netlify Forms, submitted without leaving the page)
+  // Contact form (Web3Forms, submitted without leaving the page)
   var form = document.getElementById('contactForm');
   var status = document.getElementById('formStatus');
   form.addEventListener('submit', function (e) {
@@ -40,10 +40,10 @@
     btn.disabled = true;
     status.className = 'form-status';
     status.textContent = 'Sending…';
-    var body = new URLSearchParams(new FormData(form)).toString();
-    fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body })
+    fetch(form.action, { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(form) })
+      .then(function (r) { return r.json(); })
       .then(function (r) {
-        if (!r.ok) throw new Error('bad status');
+        if (!r.success) throw new Error('rejected');
         form.reset();
         status.className = 'form-status ok';
         status.textContent = 'Thanks, your message is sent. I will reply soon.';
