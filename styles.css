@@ -205,7 +205,7 @@ p{margin:0}
 .footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 24px;padding:26px var(--pad);font-family:var(--display);font-size:14px;color:var(--ink-soft)}
 .footer .wordmark{color:var(--ink);font-size:20px}
 .footer a:last-child:hover{color:var(--ink)}
-.wa-float{position:fixed;right:22px;bottom:22px;width:56px;height:56px;border-radius:50%;background:#25a05a;display:grid;place-items:center;z-index:40;box-shadow:0 12px 28px -8px rgba(18,35,26,.5);transition:transform .2s}
+.wa-float{position:fixed;right:22px;bottom:88px;width:56px;height:56px;border-radius:50%;background:#25a05a;display:grid;place-items:center;z-index:40;box-shadow:0 12px 28px -8px rgba(18,35,26,.5);transition:transform .2s}
 .wa-float:hover{transform:translateY(-3px) scale(1.04)}
 .wa-float svg{width:28px;height:28px;fill:#fff}
 
@@ -239,7 +239,7 @@ p{margin:0}
   .about-mark{font-size:140px}
   .faq-list details p{padding-right:0}
   .footer{flex-direction:column;text-align:center}
-  .wa-float{width:52px;height:52px;right:14px;bottom:14px}
+  .wa-float{width:52px;height:52px;right:14px;bottom:80px}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
